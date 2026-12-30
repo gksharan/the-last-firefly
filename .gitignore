@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Local agent/editor files
+.agents/
+.claude/
+skills-lock.json
+AGENTS.md
+.vscode/
+.idea/
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+*.local
+.DS_Store
+Thumbs.db
